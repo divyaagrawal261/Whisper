@@ -1,4 +1,4 @@
-import commentModel from "../models/comment";
+import commentModel from "../models/comment.js";
 
 export const createComment = async(req, res)=>{
     const {comment} = req.body;

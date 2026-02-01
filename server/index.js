@@ -4,9 +4,9 @@ import commentRoutes from "./routes/commentRoutes.js";
 import dbConnect from "./config/dbConnect.js";
 import cors from "cors";
 
+dotenv.config();
 dbConnect();
 
-dotenv.config();
 
 const app = express();
 const PORT = 8080;
